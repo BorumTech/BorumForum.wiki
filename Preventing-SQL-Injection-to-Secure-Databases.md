@@ -1,0 +1,2 @@
+Preventing SQL Injection to Secure Databases started off as a Pennsylvania Junior Academy of Science 2018-2019 Project in the Computer Science category. The presentation can be found [on Google Slides](
+https://docs.google.com/a/stu.lmtsd.org/presentation/d/e/2PACX-1vRZkK1zIE9kyB3dLbTNk6rI5PpK_WeAVT3a5zP4r-hOvc7wxoHKmBJiJYXBi2AhOHt7Ult7I8gxj1m8/pub?start=false&loop=false&delayms=3000)
