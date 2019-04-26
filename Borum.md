@@ -1,0 +1,4 @@
+## A Nice Experience with AJAX
+_4/26/2019_
+
+Recently I took on the task of enabling voting functionality. Little did I know that I would be taking on using code for AJAX, a very powerful form of Asynchronous JavaScript. Using `mysqli_query` by itself was not enough because it would be run automatically. So, I almost _had_ to use AJAX. This was a good thing because it also enabled me to let the votes appear without refreshing the page. The AJAX function is called as an event handler in the onclick event handler for the vote up and vote down button. The function can be found in footer.html. This performs an XHR using the GET method to another php file that strictly performs the vote up or vote down queries and returns the new output. It worked perfectly! I shall now proceed to doing the same thing with answering questions. 
