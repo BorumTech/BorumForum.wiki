@@ -1,4 +1,8 @@
 ## A Nice Experience with AJAX
+_7/9/2019_
+
+Borum has come a very long way and I am very happy. The release date will be the first anniversary of Borum, November 13, 2019. We are currently in version 0.9.0, pre-release beta
+
 _5/4/2019_
 
 Today marks the day that I got to the adequate features for voting on questions and answers. How did I do this? Well, it took lots of research and time. I had to create an additional table that logged everyone's votes, who voted, what they voted on, and what their vote was. Before, people could vote as many times and as often as they want. This made no sense. Once this table was created and integrated, I added a few more arguments to `loadXMLDoc()`, and the code for voteup changed to this:
