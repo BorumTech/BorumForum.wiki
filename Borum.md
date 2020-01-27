@@ -1,6 +1,6 @@
 ## Shared Hosting Server Experiences
 
-_10/26/2019
+_10/26/2019_
 
 A few days ago, I was confused why I was not getting a "headers already sent" error when I should have been. Turns out there is something called output buffering of which I have now taken advantage. 
 
@@ -40,6 +40,11 @@ I was on a tech support call yesterday trying to use PHP - specifically, the PHP
    }
 
 ## A Nice Experience with AJAX
+
+_1/27/2020_
+
+Current in version 1.02, comment sections are finished. Yesterday, I was fiddling with using `fetch()` instead of the usual long and tedious `XHR`. I finally found that I had to set the Content-Type to `www-application...` in order for the POST data to be sent successfully. I also do not want to use `JSON.stringify()` and instead just send it as a query parameter string. 
+
 _7/9/2019_
 
 Borum has come a very long way and I am very happy. The release date will be the first anniversary of Borum, November 13, 2019. We are currently in version 0.9.0, pre-release beta
