@@ -38,5 +38,3 @@ I was on a tech support call yesterday trying to use PHP - specifically, the PHP
         echo "Message could not be sent. A mailing error occured. ";
     } 
    }
-
-## A Nice Experience with AJAX
