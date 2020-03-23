@@ -37,4 +37,4 @@ I was on a tech support call yesterday trying to use PHP - specifically, the PHP
     } catch (Exception $e) {
         echo "Message could not be sent. A mailing error occured. ";
     } 
-   }
+  
